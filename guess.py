@@ -2,7 +2,7 @@ import random
 
 secret = random.randint(1,10)
 attempts = 0
-MAX_LIVES = 2
+MAX_LIVES = 5
 while True:
     try:
         guess = int(input("Guess a number from 1 to 10: "))  
